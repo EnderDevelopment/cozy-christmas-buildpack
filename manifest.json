@@ -1,0 +1,87 @@
+{
+  "minecraft": {
+    "version": "1.20.1",
+    "modLoader": {
+      "id": "fabric-loader",
+      "primary": true,
+      "version": "0.16.9"
+    }
+  },
+  "manifestType": "minecraftModpack",
+  "manifestVersion": 1,
+  "name": "Cozy Christmas Creative",
+  "version": "1.0.0",
+  "author": "EnderDevelopment",
+  "files": [
+    {
+      "projectID": 306612,
+      "fileID": 5096963,
+      "required": true
+    },
+    {
+      "projectID": 398521,
+      "fileID": 5140664,
+      "required": true
+    },
+    {
+      "projectID": 404465,
+      "fileID": 4731287,
+      "required": true
+    },
+    {
+      "projectID": 459701,
+      "fileID": 5267200,
+      "required": true
+    },
+    {
+      "projectID": 377848,
+      "fileID": 4966550,
+      "required": true
+    },
+    {
+      "projectID": 360438,
+      "fileID": 5042224,
+      "required": true
+    },
+    {
+      "projectID": 448233,
+      "fileID": 4773560,
+      "required": true
+    },
+    {
+      "projectID": 308702,
+      "fileID": 5223169,
+      "required": true
+    },
+    {
+      "projectID": 456366,
+      "fileID": 5168560,
+      "required": true
+    },
+    {
+      "projectID": 414086,
+      "fileID": 4958817,
+      "required": true
+    },
+    {
+      "projectID": 526901,
+      "fileID": 5166776,
+      "required": true
+    },
+    {
+      "projectID": 551520,
+      "fileID": 5102271,
+      "required": true
+    },
+    {
+      "projectID": 419699,
+      "fileID": 5176396,
+      "required": true
+    },
+    {
+      "projectID": 509285,
+      "fileID": 4745400,
+      "required": true
+    }
+  ]
+}
